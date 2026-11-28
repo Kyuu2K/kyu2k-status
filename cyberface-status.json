@@ -1,8 +1,8 @@
 {
-  "latest": "0.5.6",
-  "minVersion": "0.5.6",
-  "message": "UPDATE v0.5.6 is out - click the gear \u003e Check for updates \u003e Download",
-  "download": "https://www.mediafire.com/folder/rblachu8zx5tv/Buyer's_App",
+  "latest": "0.6.10",
+  "minVersion": "0.6.10",
+  "message": "UPDATE v0.6.10 is out - click the gear \u003e Check for updates \u003e Download",
+  "download": "https://github.com/Kyuu2K/Cyberface-Mixer/releases/latest",
   "revoked": [
     1,
     2,
