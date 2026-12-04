@@ -1,7 +1,7 @@
 {
-  "latest": "0.6.15",
-  "minVersion": "0.6.15",
-  "message": "UPDATE v0.6.15 is out - click the gear \u003e Check for updates \u003e Download",
+  "latest": "0.6.16",
+  "minVersion": "0.6.16",
+  "message": "UPDATE v0.6.16 is out - click the gear \u003e Check for updates \u003e Download",
   "download": "https://github.com/Kyuu2K/Cyberface-Mixer/releases/latest",
   "revoked": [
     1,
@@ -14,8 +14,8 @@
     8,
     9,
     18,
+    20,
     30,
-    31,
-    20
+    31
   ]
 }
